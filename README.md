@@ -161,13 +161,13 @@ Nenhuma API key necessária.
 ### Modo Conversa Interativa
 
 ```bash
-PYTHONIOENCODING=utf-8 python chatbot.py
+python chatbot.py
 ```
 
 ### Modo Teste (executa os 7 casos de validação)
 
 ```bash
-PYTHONIOENCODING=utf-8 python chatbot.py --test
+python chatbot.py --test
 ```
 
 O relatório é salvo automaticamente em `sprint2/relatorio_testes.md`.
