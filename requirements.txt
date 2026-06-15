@@ -1,0 +1,5 @@
+# Sem dependencias externas necessarias.
+# O chatbot usa apenas bibliotecas padrao do Python (json, urllib, os, sys).
+# Requisito: Ollama instalado localmente com o modelo mistral.
+#   ollama pull mistral
+#  ollama serve
